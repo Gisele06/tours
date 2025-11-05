@@ -1,0 +1,84 @@
+
+:root{
+    --amarelo-color: #FFBC00E5;
+}
+body{
+    background-image: url(../img/fundo.png);
+    background-size: cover;
+}
+
+.container h1{
+    font-family: "Odor Mean Chey", serif;
+    font-weight: 400;
+    font-size: 60px;
+}
+
+.container span{
+    font-size: 16px;
+    font-family: "Inter", sans-serif;;
+}
+
+header{
+
+    background-color: blue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.navegacao span{
+    color: var(--amarelo-color);
+}
+
+.nav{
+    color: white; 
+
+
+}
+
+main{
+    background-color: red;
+    color: white;
+}
+
+.botao{
+    background-color: var(--amarelo-color);
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    color: black;
+    height: 46px;
+    width: 137px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 3px;
+}
+
+.paisagens{
+    display: flex;
+    justify-content: right;
+}
+
+.paisagem1 a{
+    font-family: "Inter", sans-serif;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
