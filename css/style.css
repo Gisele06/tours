@@ -1,84 +1,108 @@
-
-:root{
-    --amarelo-color: #FFBC00E5;
-}
-body{
-    background-image: url(../img/fundo.png);
+/* FUNDO */
+body {
+    background-image: url("../img/fundo.png");
     background-size: cover;
-}
-
-.container h1{
-    font-family: "Odor Mean Chey", serif;
-    font-weight: 400;
-    font-size: 60px;
-}
-
-.container span{
-    font-size: 16px;
-    font-family: "Inter", sans-serif;;
-}
-
-header{
-
-    background-color: blue;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-}
-
-.navegacao span{
-    color: var(--amarelo-color);
-}
-
-.nav{
-    color: white; 
-
-
-}
-
-main{
-    background-color: red;
-    color: white;
-}
-
-.botao{
-    background-color: var(--amarelo-color);
+    background-position: center;
+    overflow: hidden;
+    margin: 0;
     font-family: "Inter", sans-serif;
-    font-size: 16px;
-    color: black;
-    height: 46px;
-    width: 137px;
+    height: 900px;
+    width: 1400px;
+}
+
+
+/* MENU SUPERIOR */
+.menu-superior {
     display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 3px;
+    gap: 55px;
+    margin-top: 55px;
+    color: white;
+    font-size: 20px;
+    margin-left: 400px;
 }
 
-.paisagens{
+.menu-superior .inicio {
+    color: #FFBC00;
+}
+
+/* BARRA AMARELA */
+.linha-amarela {
+    width: 55px;
+    height: 2px;
+    background-color: #FFBC00;
+    margin-left: 490px;
+}
+
+/* TEXTO PRINCIPAL */
+.titulo {
+    font-family: "Odor Mean Chey", serif;
+    font-size: 95px;
+    color: white;
+    transform: translate(80px, -1180px);
+}
+
+.descricao {
+    width: 600px;
+    font-size: 22px;
+    color: white;
+    transform: translate(110px, -1170px);
+    font-weight: 300;
+    line-height: 28px;
+}
+
+/* BOTÃO */
+.botao-vermais {
+    background-color: #FFBC00;
+    width: 147px;
+    height: 56px;
+    transform: translate(450px, -1130px);
     display: flex;
-    justify-content: right;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    font-size: 20px;
+    color: black;
 }
 
-.paisagem1 a{
-    font-family: "Inter", sans-serif;
+/* IMAGENS DA DIREITA */
+.foto img {
+    border-radius: 15px;
 }
 
+.foto-um img {
+    width: 380px;
+    height: 456px;
+    transform: translate(920px, 345px);
+    border: 10px solid rgba(255, 255, 255, 0.178);
+    border-radius: 45px 45px 45px;
+}
 
+.foto-dois img {
+    width: 380px;
+    height: 456px;
+    transform: translate(1340px, -155px);
+}
 
+.foto-tres img {
+    width: 170px;
+    height: 450px;
+    transform: translate(1750px, -650px);
+}
 
+.setas{
+    transform: translate(1790px, -1520px);
+    width: 10px;
+    height: 10px;
 
+}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+/* LEGENDA */
+.nome-local {
+    transform: translate(1030px, -890px);
+    color: white;
+    width: 200px;
+    font-size: 20px;
+    font-weight: 300;
+}
